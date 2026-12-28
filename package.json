@@ -1,0 +1,27 @@
+{
+  "name": "typescript_merge",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "start": "tsx src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ativitch/typescript_merge.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ativitch/typescript_merge/issues"
+  },
+  "homepage": "https://github.com/ativitch/typescript_merge#readme",
+  "type": "module",
+  "devDependencies": {
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
